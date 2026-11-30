@@ -1,0 +1,6 @@
+{
+  "name": "WinForge Desktop Packager",
+  "description": "Convert web applications into standalone Windows desktop applications (.exe) with Electron and NSIS installers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
